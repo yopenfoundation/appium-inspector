@@ -83,7 +83,7 @@
     "react-i18next": "17.0.16",
     "react-redux": "9.3.0",
     "react-refractor": "4.0.0",
-    "react-router": "7.18.4",
+    "react-router": "7.18.8",
     "sanitize-filename": "1.6.4",
     "webdriver": "10.1.0",
     "xpath": "0.0.35"
@@ -104,7 +104,7 @@
     "electron-vite": "6.0.0",
     "oxc-transform-react": "0.152.0",
     "rimraf": "6.1.3",
-    "vite": "8.3.5",
+    "vite": "8.3.8",
     "vite-plugin-electron-renderer": "1.0.0",
     "vitest": "5.0.4"
   },
@@ -113,7 +113,21 @@
       "body-parser": "2.4.0"
     },
     "@appium/support": {
+      "plist": "5.1.2",
       "shell-quote": "1.11.0"
+    },
+    "app-builder-lib": {
+      "node-gyp": "13.2.0",
+      "plist": "5.1.2",
+      "tar": "8.1.9"
+    },
+    "appium": {
+      "ws": "8.23.4"
+    },
+    "cheerio": {
+      "parse5": "8.1.1",
+      "parse5-htmlparser2-tree-adapter": "8.0.0",
+      "parse5-parser-stream": "8.0.0"
     }
   },
   "devEngines": {
