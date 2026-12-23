@@ -1,0 +1,41 @@
+version: 2
+
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    versioning-strategy: increase
+    # Version updates off: security updates only.
+    open-pull-requests-limit: 0
+    groups:
+      security_updates:
+        applies-to: security-updates
+        patterns:
+          - "*"
+  - package-ecosystem: "npm"
+    directory: "/plugins"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    versioning-strategy: increase
+    # Version updates off: security updates only.
+    open-pull-requests-limit: 0
+    groups:
+      security_updates:
+        applies-to: security-updates
+        patterns:
+          - "*"
+  - package-ecosystem: "github-actions"
+    directory: ".github/workflows"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    # Version updates off: security updates only.
+    open-pull-requests-limit: 0
+    groups:
+      security_updates:
+        applies-to: security-updates
+        patterns:
+          - "*"
