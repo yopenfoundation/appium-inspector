@@ -110,9 +110,11 @@
   },
   "overrides": {
     "@appium/base-driver": {
+      "axios": "1.23.0",
       "body-parser": "2.4.0"
     },
     "@appium/support": {
+      "axios": "1.23.0",
       "plist": "5.1.2",
       "shell-quote": "1.11.0"
     },
@@ -122,6 +124,7 @@
       "tar": "8.1.9"
     },
     "appium": {
+      "axios": "1.23.0",
       "ws": "8.23.4"
     },
     "cheerio": {
